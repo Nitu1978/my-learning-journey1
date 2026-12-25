@@ -1,2 +1,18 @@
-# my-learning-journey1
-My coding practice and learning projects
+#My Learning Journey
+Hi,I'm Nitu Kumari
+I'm a third year BCA student from Ranchi,India.
+#About Me
+-Learning Python and JavaScript.
+-Exploring AI/ML
+-Learning Web Development
+-Interested in Open Source Contribution
+#Skills
+-Python
+-Java
+-HTML
+-JavaScript
+#My Goal
+To become a skilled developer and contribute to open-source projects.
+#Currently Learning
+-Git and Github
+-Open source Development
